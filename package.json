@@ -1,0 +1,28 @@
+{
+  "name": "playwright-api-framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gobhij/playwright-api-framework.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gobhij/playwright-api-framework/issues"
+  },
+  "homepage": "https://github.com/gobhij/playwright-api-framework#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "@types/node": "^26.0.0"
+  },
+  "dependencies": {
+    "allure-playwright": "^3.10.0",
+    "axios": "^1.18.1",
+    "js-yaml": "^5.1.0",
+    "winston": "^3.19.0"
+  }
+}
